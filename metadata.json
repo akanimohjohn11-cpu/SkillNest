@@ -1,0 +1,6 @@
+{
+  "name": "SkillNest",
+  "description": "Trusted Nigerian skills and professional services marketplace connecting clients with verified artisans, technicians, and specialists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
